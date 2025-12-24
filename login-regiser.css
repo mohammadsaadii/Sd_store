@@ -1,0 +1,420 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  body {
+    min-height: 100vh;
+  }
+  nav .logo {
+    font-size: 1.8em;
+    color: #e91e63;
+    margin-left: 10px;
+  }
+  nav {
+    background: rgb(24, 24, 24);
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 1s;
+    width: 100%;
+    z-index: 100000;
+  }
+  nav ul {
+    list-style: none;
+  }
+  nav li {
+    height: 50px;
+  }
+  nav a {
+    margin: 8px 80px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+  }
+  .nav {
+    display: flex;
+  }
+  
+  .side-bar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 150px;
+    width: 250px;
+    z-index: 999;
+    background: rgba(24, 24, 24, 0.298);
+    box-shadow: 10px 0 10px rgb(0, 0, 0.5);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    transition: all 1s;
+  }
+  .side-bar li {
+    width: 100%;
+    margin-top: 0px;
+    font-size: 1.2em;
+    text-align: center;
+    transition: all 1s;
+  }
+  nav .icon {
+    font-size: 2em;
+  }
+  nav .icon2 {
+    font-size: 2em;
+    position: relative;
+    top: 0;
+    left: 20px;
+  }
+  
+  .AboutUs {
+    transition: 0.4;
+    position: relative;
+    padding: 10px;
+  }
+  
+  .AboutUs::after,
+  .AboutUs::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    transition: all 0.4, opacity 0.1s 0.4s;
+    opacity: 0;
+  }
+  .AboutUs::after {
+    bottom: 0;
+    right: 0;
+    border-bottom: 3px solid #e91e63;
+    border-right: 3px solid #e91e63;
+  }
+  .AboutUs::before {
+    top: 0;
+    left: 0;
+  
+    border-left: 3px solid #e91e63;
+    border-top: 3px solid #e91e63;
+  }
+  .AboutUs:hover::after,
+  .AboutUs:hover::before {
+    width: 100%;
+    height: 100%;
+    transition: 0.4s, opacity 0.1s;
+    opacity: 1;
+  }
+  .LogIn {
+    transition: 0.4;
+    position: relative;
+    padding: 10px;
+  }
+  .LogIn::after,
+  .LogIn::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    transition: all 0.4, opacity 0.1s 0.4s;
+    opacity: 0;
+  }
+  .LogIn::after {
+    bottom: 0;
+    right: 0;
+    border-bottom: 3px solid #e91e63;
+    border-right: 3px solid #e91e63;
+  }
+  .LogIn::before {
+    top: 0;
+    left: 0;
+  
+    border-left: 3px solid#e91e63;
+    border-top: 3px solid #e91e63;
+  }
+  .LogIn:hover::after,
+  .LogIn:hover::before {
+    width: 100%;
+    height: 100%;
+    transition: 0.4s, opacity 0.1s;
+    opacity: 1;
+  }
+  nav a:hover {
+    color: #e91e63;
+  }
+  
+  nav li:first-child {
+    margin-right: auto;
+  }
+  
+  .wrapper {
+    position: relative;
+    width: 400px;
+    height: 700px;
+    bottom: 65px;
+  }
+  .form-wrapper {
+    position: absolute;
+    top: 20%;
+    left: 120%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background: rgb(24, 24, 24);
+    box-shadow: 0 0 10px rgb(24, 24, 24);
+  }
+  .wrapper.animate-sign-up .form-wrapper.sign-in {
+    transform: rotate(7deg);
+    animation: animate2 0.7s ease-in-out forwards;
+    animation-delay: 0.3s;
+  }
+  
+  .wrapper.animate-sign-in .form-wrapper.sign-in {
+    animation: animate 1.5s ease-in-out forwards;
+  }
+  @keyframes animate {
+    0% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(-500px);
+    }
+    100% {
+      transform: translateX(0) rotate(7deg);
+    }
+  }
+  .wrapper .form-wrapper.sign-up {
+    transform: rotate(7deg);
+  }
+  .wrapper.animate-sign-in .form-wrapper.sign-up {
+    animation: animate2 0.7s ease-in-out forwards;
+    animation-delay: 0.3s;
+  }
+  @keyframes animate2 {
+    0% {
+      transform: rotate(7deg);
+    }
+    100% {
+      transform: rotate(0);
+      z-index: 1;
+    }
+  }
+  
+  .wrapper.animate-sign-up .form-wrapper.sign-up {
+    animation: animate3 1.5s ease-in-out forwards;
+  }
+  @keyframes animate3 {
+    0% {
+      transform: translateX(0);
+      z-index: 1;
+    }
+    50% {
+      transform: translateX(500px);
+    }
+    100% {
+      transform: translateX(0) rotate(7deg);
+    }
+  }
+  h2 {
+    font-size: 30px;
+    color: white;
+    text-align: center;
+  }
+  .input-group {
+    position: relative;
+    width: 320px;
+    margin: 30px 0;
+  }
+  .input-group label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: white;
+    padding: 0 5px;
+    pointer-events: none;
+    transition: 0.3s;
+  }
+  .input-group input {
+    width: 95%;
+    height: 40px;
+    font-size: 16px;
+    color: white;
+    padding: 0 10px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+  }
+  .input-group input:focus ~ label,
+  .input-group input:valid ~ label {
+    top: 0;
+    font-size: 12px;
+    background-color: rgb(24, 24, 24);
+  }
+  
+  .forget-password {
+    margin: -15px 0 15px;
+  }
+  .forget-password a {
+    color: white;
+    font-size: 14px;
+  }
+  
+  .forget-password a:hover {
+    text-decoration: underline;
+  }
+  
+  .btn {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 102%;
+    height: 40px;
+    background-color: white;
+    box-shadow: 0 2px 10px white;
+    font-size: 16px;
+    color: rgb(24, 24, 24);
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none;
+  }
+  
+  .sign-link {
+    font-size: 14px;
+    text-align: center;
+    margin: 25px 0;
+  }
+  
+  .sign-link p {
+    color: white;
+  }
+  .sign-link p a {
+    color: #e91e63;
+    font-weight: 600;
+  }
+  .sign-link p a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer {
+    background-color: rgb(24, 24, 24);
+    padding: 70px 0;
+    margin-top: 100px;
+  }
+  .container {
+    max-width: 1170px;
+    margin: auto;
+  }
+  ul {
+    list-style: none;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .footer-col {
+    width: 25%;
+    padding: 0 15px;
+  }
+  .footer-col h4 {
+    font-size: 20px;
+    color: #ffffff;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+    font-weight: 500;
+    position: relative;
+  }
+  .footer-col h4::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: #e91e63;
+    height: 2px;
+    box-sizing: border-box;
+    width: 50px;
+  }
+  .footer-col ul li:not(:last-child) {
+    margin-bottom: 10px;
+  }
+  .footer-col ul li a {
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 300;
+    color: #bbbbbb;
+    transition: all 0.3s ease;
+  }
+  .footer-col ul li a:hover {
+    color: #e91e63;
+    padding-left: 8px;
+  }
+  .footer-col .social-links a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 0 10px 10px 0;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    color: #ffffff;
+    transition: all 0.5s ease;
+    font-size: 25px;
+  }
+  .footer-col .insta:hover {
+    color: #e91e63;
+    background-color: #ffffff;
+  }
+  .footer-col .face:hover {
+    color: rgb(0, 0, 255);
+    background-color: #ffffff;
+  }
+  .footer-col .twitt:hover {
+    color: rgb(81, 81, 251);
+    background-color: #ffffff;
+  }
+  .footer-col .call:hover {
+    color: green;
+    background-color: #ffffff;
+  }
+  
+  @media (max-width: 1000px) {
+    .form-wrapper {
+      position: absolute;
+      top: 20%;
+      left: 40%;
+    }
+  }
+  @media (max-width: 600px) {
+    .form-wrapper {
+      position: absolute;
+      top: 20%;
+      left: 10%;
+    }
+  }
+  @media (max-width: 920px) {
+    #hide {
+      display: none;
+    }
+    @media (max-width: 767px) {
+      .footer-col {
+        width: 50%;
+        margin-bottom: 30px;
+      }
+    }
+    @media (max-width: 574px) {
+      .footer-col {
+        width: 100%;
+      }
+    }
+  }
+  

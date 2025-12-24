@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link rel="stylesheet" href="about-us.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="logo">SD Fashion <ion-icon name="shirt"></ion-icon></a>
+
+      <ul class="side-bar">
+        <li onclick="closeside()">
+          <a href="" class="icon2"><ion-icon name="close"></ion-icon></a>
+        </li>
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="login.php" class="">LogIn</a></li>
+      </ul>
+
+      <ul class="nav">
+        <li><a href="index.html" class="AboutUs" id="hide">Home</a></li>
+        <li><a href="login.php" class="LogIn" id="hide">LogIn</a></li>
+        <li onclick="side()">
+          <a href="#" class="icon"><ion-icon name="menu-outline"></ion-icon></a>
+        </li>
+      </ul>
+    </nav>
+    <header>
+      <h1>Your SD Fashion</h1>
+      <p>Discover Style, Discover You</p>
+    </header>
+
+    <section>
+      <h2>About Us</h2>
+      <p>
+        Welcome to Your SD Fashion, where fashion meets comfort! At our
+        store, we believe that clothing is more than just a way to cover your
+        body; it's a form of self-expression. Our mission is to provide you with
+        trendy and comfortable outfits that allow you to showcase your unique
+        style.
+      </p>
+
+      <p>
+        With a passion for fashion, we curate a diverse collection of clothing
+        that caters to different tastes and preferences. Whether you're looking
+        for casual wear, business attire, or something for a special occasion,
+        we've got you covered.
+      </p>
+      <p>
+        Quality and customer satisfaction are at the heart of everything we do.
+        Our team is dedicated to offering you the latest fashion trends without
+        compromising on comfort and durability. We source our clothing from
+        reputable suppliers who share our commitment to excellence.
+      </p>
+
+      <h2>Our Values</h2>
+      <p>
+        1. Fashion for All: We believe that everyone deserves to feel stylish
+        and confident in what they wear.
+      </p>
+      <p>
+        2. Quality Matters:We carefully select high-quality fabrics and
+        materials to ensure the longevity of our products.
+      </p>
+      <p>
+        3. Exceptional Service:Your satisfaction is our priority. Our
+        friendly staff is here to assist you and make your shopping experience
+        enjoyable.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#"> Our Service</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Affiliate Programs</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Get Help</h4>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Shipping</a></li>
+              <li><a href="#">Returns</a></li>
+              <li><a href="#">Order Status</a></li>
+              <li><a href="#">Payment Option</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Online Shop</h4>
+            <ul>
+              <li><a href="#">Watch</a></li>
+              <li><a href="#">Bag</a></li>
+              <li><a href="#">Shoes</a></li>
+              <li><a href="#">Dress</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="face"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+              <a href="#" class="twitt"
+                ><ion-icon name="logo-twitter"></ion-icon
+              ></a>
+              <a href="#" class="insta"
+                ><ion-icon name="logo-instagram"></ion-icon
+              ></a>
+              <a href="#" class="call"
+                ><ion-icon name="call-outline"></ion-icon
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function side() {
+        const SideBar = document.querySelector(".side-bar");
+        SideBar.style.display = "flex";
+      }
+      function closeside() {
+        const SideBar = document.querySelector(".side-bar");
+        SideBar.style.display = "none";
+      }
+    </script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

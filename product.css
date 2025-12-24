@@ -1,0 +1,70 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+nav{
+    text-align: center;
+    font-size: 2.7em;
+    margin-top: 20px;
+}
+
+.box{
+display: flex;
+justify-content: space-around;
+margin-top: 50px;
+text-decoration: underline;
+}
+
+button{
+    width: 350px;
+    height: 250px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 3px 4px 3px #00000066;
+    background:rgba(0, 0, 0, 0.1) ;
+    cursor: pointer;
+    transition: all .5s ;
+
+
+}
+button a{
+    color: black;
+    font-size: 1.6em;
+    font-weight: 700;
+position: relative;
+text-transform: uppercase;
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+}
+button:hover{
+    background:rgba(0, 0, 0, 0.5) ;
+    transform: scale(1.1);
+    letter-spacing: 2px;
+}
+.icon{
+    color: black;
+    font-size:5em ;
+    font-weight: 700;
+    margin-top: 20px;
+
+}
+.she{
+    font-size: 3em;
+    background-color: #555555;
+    width: 70px;
+    border-radius: 50%;
+    cursor: pointer;
+    text-align: center;
+    transition:all 0.5 ;
+    margin-left: 20px;
+  }
+  .she:hover{
+    transform: scale(1.1);
+    background-color: #ffffff;
+   
+  }

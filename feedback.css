@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: monospace ;
+}
+body{
+    background: whitesmoke;
+}
+.rating {
+    unicode-bidi: bidi-override;
+        direction: rtl;
+        text-align: center;
+    }
+
+    .rating > input {
+        display: none;
+    }
+
+    .rating > label:before {
+        content: "\2605";
+        font-size: 40px;
+        padding: 5px;
+        color: grey;
+        cursor: pointer;
+    }
+
+    .rating > input:checked ~ label:before,
+    .rating > input:hover ~ label:before {
+        color: gold;
+    }
+
+    .rating > label:hover:before {
+        color: gold;
+    }
+
+    h2{
+        text-align: center;
+        margin: 20px;
+        font-size: 3em;
+    }
+    .comm{
+        margin-left: 40px;
+        
+    }
+    .comm label{
+        font-size: 2em;
+    }
+    .comm textarea{
+        font-size: 1.8em;
+    }
+    .comm input{
+        width: 140px;
+        height: 40px;
+        font-size: 1.6em;
+        border: none;
+        background: rgba(255, 217, 0, 0.286);
+        transition: all .5s;
+        font-weight: 800;
+    }
+    .comm input:hover{
+        background: gold;
+    }
+
+    table{
+        width: 93%;
+        margin-left: 40px;
+    }
+    table th{
+        border-bottom: 2px black solid;
+        font-size: 1.5em;
+        background-color: gold;
+    }
+
+    table td{
+        text-align: center;
+        font-size: 1.2em;
+        font-weight: 600;
+        background-color: rgba(255, 217, 0, 0.144);
+        padding: 8px;
+    }.she{
+        font-size: 3em;
+        background-color: gold;
+        width: 70px;
+        height: 50px;
+        border-radius: 50%;
+        cursor: pointer;
+        text-align: center;
+        transition:all 0.5 ;
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+    .she:hover{
+        transform: scale(1.1);
+       
+    }
